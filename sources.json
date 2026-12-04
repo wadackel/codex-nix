@@ -1,22 +1,22 @@
 {
-  "version": "0.173.0",
-  "tag": "rust-v0.173.0",
+  "version": "0.174.0",
+  "tag": "rust-v0.174.0",
   "platforms": {
     "aarch64-darwin": {
-      "url": "https://github.com/openai/codex/releases/download/rust-v0.173.0/codex-package-aarch64-apple-darwin.tar.gz",
-      "hash": "sha256-EoqsO8ED7JvOuYJFszVNP+sGQpHYDuSJV1O5F0724Tw="
+      "url": "https://github.com/openai/codex/releases/download/rust-v0.174.0/codex-package-aarch64-apple-darwin.tar.gz",
+      "hash": "sha256-YGE/T5LTGf/DBluMB7sTOQaerse44pBQxprtH1kiTvU="
     },
     "x86_64-darwin": {
-      "url": "https://github.com/openai/codex/releases/download/rust-v0.173.0/codex-package-x86_64-apple-darwin.tar.gz",
-      "hash": "sha256-noU40QEmjVA+Nlm+s4/8d9B8rlg+Rs/dp9iXyiHXgMY="
+      "url": "https://github.com/openai/codex/releases/download/rust-v0.174.0/codex-package-x86_64-apple-darwin.tar.gz",
+      "hash": "sha256-5C1Q8pvcUE6piBPzBXoDpWuAaxrZcqOJsnvYalKL+is="
     },
     "aarch64-linux": {
-      "url": "https://github.com/openai/codex/releases/download/rust-v0.173.0/codex-package-aarch64-unknown-linux-musl.tar.gz",
-      "hash": "sha256-YH2u05GUpXoM5Ifo3SAQBMdkjioH572n0DonXwPhokw="
+      "url": "https://github.com/openai/codex/releases/download/rust-v0.174.0/codex-package-aarch64-unknown-linux-musl.tar.gz",
+      "hash": "sha256-nxuzEqlYF4rD4IocrbOanxp+qo20neaRCOU8RQCl6Qo="
     },
     "x86_64-linux": {
-      "url": "https://github.com/openai/codex/releases/download/rust-v0.173.0/codex-package-x86_64-unknown-linux-musl.tar.gz",
-      "hash": "sha256-nqNmnIh43mV42K2GZTNi2fBrK8KFJHoVhXp/hFzhPew="
+      "url": "https://github.com/openai/codex/releases/download/rust-v0.174.0/codex-package-x86_64-unknown-linux-musl.tar.gz",
+      "hash": "sha256-w1TQhxRSFUnxt/aN4AwezqsWcu9iH0IegDugVqelEBM="
     }
   }
 }
